@@ -1,0 +1,51 @@
+Data,Negozi,Prodotti,Quantita,Prezzo_Unitario,Incasso,Categoria
+2025-01-01,Verona,Tv,6,767.25,4603.5,Elettrodomestici
+2025-01-02,Firenze,Smartphone,5,1016.73,5083.65,Informatica
+2025-01-03,Treviso,AiO PC,11,589.05,6479.55,Informatica
+2025-01-04,Torino,Laptop,11,214.83,2363.13,Informatica
+2025-01-05,Verona,Lavatrice,12,357.39,4288.68,Elettrodomestici
+2025-01-06,Ancona,AiO PC,9,820.71,7386.39,Informatica
+2025-01-07,Napoli,Laptop,7,660.33,4622.31,Informatica
+2025-01-08,Verona,PC,12,1034.55,12414.6,Informatica
+2025-01-09,Treviso,PC,10,678.15,6781.5,Informatica
+2025-01-10,Torino,Frigorifero,7,749.43,5246.01,Elettrodomestici
+2025-01-11,Firenze,AiO PC,5,553.41,2767.05,Informatica
+2025-01-12,Treviso,PC,7,998.91,6992.37,Informatica
+2025-01-13,Treviso,Laptop,9,1070.19,9631.71,Informatica
+2025-01-14,Napoli,Frigorifero,7,268.29,1878.03,Elettrodomestici
+2025-01-15,Bergamo,Laptop,5,981.09,4905.45,Informatica
+2025-01-16,Torino,Frigorifero,9,802.89,7226.01,Elettrodomestici
+2025-01-17,Roma,AiO PC,14,1052.37,14733.18,Informatica
+2025-01-18,Treviso,Lavatrice,11,303.93,3343.23,Elettrodomestici
+2025-01-19,Bergamo,Monitor,11,482.13,5303.43,Informatica
+2025-01-20,Roma,Lavastoviglie,13,339.57,4414.41,Elettrodomestici
+2025-01-21,Torino,Lavatrice,14,838.53,11739.42,Elettrodomestici
+2025-01-22,Milano,Stereo,14,375.21,5252.94,Elettrodomestici
+2025-01-23,Ancona,Laptop,7,499.95,3499.65,Informatica
+2025-01-24,Bergamo,Stereo,11,446.49,4911.39,Elettrodomestici
+2025-01-25,Bari,Lavatrice,5,856.35,4281.75,Elettrodomestici
+2025-01-26,Milano,Frigorifero,8,606.87,4854.96,Elettrodomestici
+2025-01-27,Ancona,Lavastoviglie,8,945.45,7563.6,Elettrodomestici
+2025-01-28,Napoli,Lavastoviglie,9,624.69,5622.21,Elettrodomestici
+2025-01-29,Verona,Smartphone,11,517.77,5695.47,Informatica
+2025-01-30,Firenze,Lavastoviglie,11,909.81,10007.91,Elettrodomestici
+2025-01-31,Bari,Monitor,8,250.47,2003.76,Informatica
+2025-02-01,Napoli,Lavastoviglie,11,571.23,6283.53,Elettrodomestici
+2025-02-02,Torino,Lavatrice,7,785.07,5495.49,Elettrodomestici
+2025-02-03,Napoli,Smartphone,10,428.67,4286.7,Informatica
+2025-02-04,Verona,Lavatrice,6,535.59,3213.54,Elettrodomestici
+2025-02-05,Torino,Lavatrice,14,731.61,10242.54,Elettrodomestici
+2025-02-06,Bari,Tv,13,713.79,9279.27,Elettrodomestici
+2025-02-07,Verona,Smartphone,9,891.99,8027.91,Informatica
+2025-02-08,Roma,Lavatrice,10,410.85,4108.5,Elettrodomestici
+2025-02-09,Firenze,Tv,8,464.31,3714.48,Elettrodomestici
+2025-02-10,Bari,Tv,14,286.11,4005.54,Elettrodomestici
+2025-02-11,Roma,Smartphone,11,321.75,3539.25,Informatica
+2025-02-12,Ancona,Stereo,13,393.03,5109.39,Elettrodomestici
+2025-02-13,Bari,Frigorifero,11,695.97,7655.67,Elettrodomestici
+2025-02-14,Ancona,Monitor,5,927.63,4638.15,Informatica
+2025-02-15,Torino,Frigorifero,5,642.51,3212.55,Elettrodomestici
+2025-02-16,Roma,Lavastoviglie,13,874.17,11364.21,Elettrodomestici
+2025-02-17,Firenze,Monitor,13,963.27,12522.51,Informatica
+2025-02-18,Verona,Lavastoviglie,8,232.65,1861.2,Elettrodomestici
+2025-02-19,Treviso,Lavatrice,13,197.01,2561.13,Elettrodomestici
